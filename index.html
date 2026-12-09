@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Шахматы">
+<meta name="theme-color" content="#262421">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>Шахматный судья</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="s-game" class="scr"></section>
+  <section id="s-tour" class="scr" hidden></section>
+  <section id="s-archive" class="scr" hidden></section>
+  <section id="s-review" class="scr" hidden></section>
+</main>
+<nav id="tabs">
+  <button data-act="tab" data-arg="game"><span>♟</span>Партия</button>
+  <button data-act="tab" data-arg="tour"><span>🏆</span>Турнир</button>
+  <button data-act="tab" data-arg="archive"><span>🗂</span>Архив</button>
+</nav>
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
